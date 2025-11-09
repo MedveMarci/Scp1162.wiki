@@ -47,8 +47,9 @@ custom_room_locations:
     x: 16.414
     y: 13.234
     z: 3.69
-  rotation_x: 0
-  rotation_y: 0
-  rotation_z: 0
+  rotation:
+    x: 0
+    y: 0
+    z: 0
   chance: 100
 ```
