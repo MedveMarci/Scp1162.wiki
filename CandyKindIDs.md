@@ -1,0 +1,15 @@
+```
+Rainbow,
+Yellow,
+Purple,
+Red,
+Green,
+Blue,
+Pink,
+Orange,
+White,
+Gray,
+Black,
+Brown,
+Evil
+```
